@@ -1,0 +1,21 @@
+{
+  "user": {
+    "name": "Usuario",
+    "created_at": "2026-05-01T21:59:52.489849"
+  },
+  "ingresos": [
+    {
+      "id": 1,
+      "monto": 100,
+      "fecha": "2026-05-01",
+      "descripcion": "Test Income",
+      "categoria": "Otros",
+      "nota": "",
+      "timestamp": "2026-05-01T21:59:52.490258"
+    }
+  ],
+  "gastos": [],
+  "inversiones": [],
+  "metas": {},
+  "presupuesto_anual": {}
+}

@@ -1,0 +1,49 @@
+{
+  "user": {
+    "name": "Usuario",
+    "created_at": "2026-04-30T21:11:50.839777"
+  },
+  "ingresos": [
+    {
+      "id": 1,
+      "monto": 5000,
+      "fecha": "2024-04-01",
+      "descripcion": "Sueldo mensual",
+      "categoria": "Sueldo",
+      "nota": "Ingreso principal",
+      "timestamp": "2026-04-30T21:11:50.839791"
+    }
+  ],
+  "gastos": [
+    {
+      "id": 1,
+      "monto": 1200,
+      "fecha": "2024-04-05",
+      "descripcion": "Renta",
+      "categoria": "Vivienda",
+      "nota": "",
+      "timestamp": "2026-04-30T21:11:50.840422"
+    },
+    {
+      "id": 2,
+      "monto": 300,
+      "fecha": "2024-04-06",
+      "descripcion": "Despensa",
+      "categoria": "Alimentacion",
+      "nota": "",
+      "timestamp": "2026-04-30T21:11:50.840932"
+    },
+    {
+      "id": 3,
+      "monto": 100,
+      "fecha": "2024-04-10",
+      "descripcion": "Gasolina",
+      "categoria": "Transporte",
+      "nota": "",
+      "timestamp": "2026-04-30T21:11:50.841282"
+    }
+  ],
+  "inversiones": [],
+  "metas": {},
+  "presupuesto_anual": {}
+}

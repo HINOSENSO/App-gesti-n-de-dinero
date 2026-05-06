@@ -1,0 +1,100 @@
+{
+  "user": {
+    "name": "Usuario",
+    "created_at": "2026-04-30T21:32:02.029709"
+  },
+  "ingresos": [
+    {
+      "id": 1,
+      "monto": 1974.98,
+      "fecha": "2026-01-01",
+      "descripcion": "vivienda",
+      "categoria": "sueldo",
+      "nota": "",
+      "timestamp": "2026-04-30T21:38:02.221385"
+    },
+    {
+      "id": 2,
+      "monto": 300,
+      "fecha": "2026-01-04",
+      "descripcion": "chancho",
+      "categoria": "de chancho",
+      "nota": "el gym de chancho",
+      "timestamp": "2026-04-30T21:39:03.607579"
+    },
+    {
+      "id": 3,
+      "monto": 86,
+      "fecha": "2026-01-05",
+      "descripcion": "vivienda",
+      "categoria": "sueldo",
+      "nota": "",
+      "timestamp": "2026-04-30T21:39:35.028128"
+    },
+    {
+      "id": 4,
+      "monto": 5,
+      "fecha": "2026-01-12",
+      "descripcion": "compras",
+      "categoria": "bizumm",
+      "nota": "",
+      "timestamp": "2026-04-30T21:40:14.698589"
+    },
+    {
+      "id": 5,
+      "monto": 2000,
+      "fecha": "2026-01-13",
+      "descripcion": "sueldo",
+      "categoria": "vivienda",
+      "nota": "",
+      "timestamp": "2026-04-30T21:40:38.654239"
+    }
+  ],
+  "gastos": [
+    {
+      "id": 1,
+      "monto": 284,
+      "fecha": "2026-04-30",
+      "descripcion": "comida",
+      "categoria": "alimentación",
+      "nota": "",
+      "timestamp": "2026-04-30T21:41:18.771439"
+    },
+    {
+      "id": 2,
+      "monto": 1000,
+      "fecha": "2026-04-30",
+      "descripcion": "vida",
+      "categoria": "vida",
+      "nota": "",
+      "timestamp": "2026-04-30T21:48:44.024453"
+    },
+    {
+      "id": 3,
+      "monto": 3000,
+      "fecha": "2026-04-30",
+      "descripcion": "xomida",
+      "categoria": "comida",
+      "nota": "",
+      "timestamp": "2026-04-30T21:49:40.684930"
+    },
+    {
+      "id": 4,
+      "monto": 3000,
+      "fecha": "2026-01-12",
+      "descripcion": "comida",
+      "categoria": "comida",
+      "nota": "",
+      "timestamp": "2026-04-30T21:50:02.370550"
+    }
+  ],
+  "inversiones": [],
+  "metas": {
+    "2026-01": {
+      "monto": 100,
+      "descripcion": "para la matricula",
+      "timestamp": "2026-04-30T21:41:36.603212"
+    }
+  },
+  "presupuesto_anual": {}
+}

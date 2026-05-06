@@ -1,0 +1,61 @@
+[21:58:59.769] FinancialService.__init__() - username='helena2', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:58:59.770] _load_data() called for username='helena2', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:58:59.771] File doesn't exist, will be created on _save_data()
+[21:58:59.772] User 'helena2' is not admin, skipping legacy migration
+[21:58:59.841] FinancialService.__init__() - username='helena2', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:58:59.843] _load_data() called for username='helena2', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:58:59.844] FinancialService.__init__() - username='helena2', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:58:59.846] File doesn't exist, will be created on _save_data()
+[21:58:59.848] User 'helena2' is not admin, skipping legacy migration
+[21:58:59.845] FinancialService.__init__() - username='helena2', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:58:59.849] _load_data() called for username='helena2', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:58:59.852] File doesn't exist, will be created on _save_data()
+[21:58:59.846] _load_data() called for username='helena2', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:58:59.852] User 'helena2' is not admin, skipping legacy migration
+[21:58:59.853] File doesn't exist, will be created on _save_data()
+[21:58:59.857] User 'helena2' is not admin, skipping legacy migration
+[21:58:59.851] FinancialService.__init__() - username='helena2', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:58:59.869] _load_data() called for username='helena2', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:58:59.875] File doesn't exist, will be created on _save_data()
+[21:58:59.875] User 'helena2' is not admin, skipping legacy migration
+[21:59:28.593] FinancialService.__init__() - username='helena2', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:59:28.594] _load_data() called for username='helena2', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:59:28.595] File doesn't exist, will be created on _save_data()
+[21:59:28.595] User 'helena2' is not admin, skipping legacy migration
+[21:59:52.485] FinancialService.__init__() - username='helena2', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:59:52.486] FinancialService.__init__() - username='helena2', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:59:52.487] _load_data() called for username='helena2', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:59:52.487] _load_data() called for username='helena2', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json'
+[21:59:52.488] File doesn't exist, will be created on _save_data()
+[21:59:52.488] File doesn't exist, will be created on _save_data()
+[21:59:52.489] User 'helena2' is not admin, skipping legacy migration
+[21:59:52.489] User 'helena2' is not admin, skipping legacy migration
+[21:59:52.490] ✓ Saved data to C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_helena2.json
+[22:00:41.787] FinancialService.__init__() - username='admin', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:41.787] _load_data() called for username='admin', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:41.788] ✓ Loaded existing file: C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json
+[22:00:41.789] Per-user file already has data, skipping migration for 'admin'
+[22:00:41.841] FinancialService.__init__() - username='admin', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:41.842] _load_data() called for username='admin', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:41.844] ✓ Loaded existing file: C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json
+[22:00:41.844] FinancialService.__init__() - username='admin', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:41.845] FinancialService.__init__() - username='admin', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:41.845] Per-user file already has data, skipping migration for 'admin'
+[22:00:41.851] _load_data() called for username='admin', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:41.853] ✓ Loaded existing file: C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json
+[22:00:41.852] FinancialService.__init__() - username='admin', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:41.851] _load_data() called for username='admin', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:41.860] _load_data() called for username='admin', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:41.859] Per-user file already has data, skipping migration for 'admin'
+[22:00:41.861] ✓ Loaded existing file: C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json
+[22:00:41.861] ✓ Loaded existing file: C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json
+[22:00:41.864] Per-user file already has data, skipping migration for 'admin'
+[22:00:41.864] Per-user file already has data, skipping migration for 'admin'
+[22:00:57.033] FinancialService.__init__() - username='admin', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:57.034] _load_data() called for username='admin', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:57.035] ✓ Loaded existing file: C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json
+[22:00:57.036] Per-user file already has data, skipping migration for 'admin'
+[22:00:57.210] FinancialService.__init__() - username='admin', db_path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:57.215] _load_data() called for username='admin', path='C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json'
+[22:00:57.215] ✓ Loaded existing file: C:\Users\pepinaco\Desktop\Ahorro\APP\ahorro.app\financial_data_admin.json
+[22:00:57.216] Per-user file already has data, skipping migration for 'admin'
